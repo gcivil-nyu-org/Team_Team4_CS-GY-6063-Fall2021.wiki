@@ -1,5 +1,5 @@
 # StudyCity Epics
-## Profile Registration & Management - User & Businesses
+## Profile Registration & Management - User & Business
 Users and StudySpaces can register on our website by providing a username and password. They can reset their accounts if they forget the password. They can log in to our website with the accounts they created. They can also edit their profile and add extra security.
 * As a user, I want to be able to create an account by providing an email, username, and password.
 * As a user, I want to be able to edit, and update my account profile.
@@ -34,12 +34,12 @@ These attributes include but are not limited to:
 * As a user, I want to be able to provide a general review on a StudySpace
 * As a user, I want to be able to provide feedback on the attributes of a StudySpace that in a way that will be beneficial to other users
 
-## Search for StudySpaces - Businesses
+## Search for StudySpaces - Business
 Businesses that have registered their location as a StudyCity StudySpace will have the same search capabilities as the standard user, allowing them to see the attributes of local competitors without the ability to review and rate any location. They can use this information to analyze their competitors' relative offerings which could assist in their ability to make sound business decisions about attracting users. StudySpace businesses will also have a dashboard of aggregate user data that gives pertinent information about their customer base, including average age, composition of user-type, user-reputation, etc, as well as time-series ratings for their location.
 * As a StudySpace owner, I want to be able to see user feedback on my location as well as high-level insights/data that the business can use to better adapt to user expectations
 * As a StudySpace owner, I want to be able to search for competitive locations and view user reviews
 
-## Advertise - Businesses
+## Advertise - Business
 Businesses that have registered their account as a StudyCity ‘Business Account’ will have the option to purchase targeted advertising either in the form of a more prominent “pin” located on the map interface or within the websites available ad space. 
 * As a StudySpace owner, I want to be able to purchase advertising space on StudyCity’s website
 * As a StudySpace owner, I want to be able to pay to emphasize my location and its relative attributes on the map interface relative to other locations
