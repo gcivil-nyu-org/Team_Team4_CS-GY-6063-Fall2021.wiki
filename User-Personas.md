@@ -13,4 +13,5 @@ Administrators will verify and authenticate claimed business accounts, ensuring 
 
 Administrators will also moderate and review user reviews and ratings. If the reviews and ratings violate community guidelines and StudyCity’s Terms and Conditions, administrators have the ability to mute associated accounts and remove reviews. The system will also have an automated system to detect certain keywords and flag inappropriate posts, alleviating the administrator from having to review all content manually.
 
-
+## Database
+The database system will be the backbone of the StudyCity application, handling the StudySpace bootstrapping, managing user and business accounts, allowing all users to search and access location-level information, and provide the administrators with the ability to moderate the platform and track verified and unverified claim locations.
