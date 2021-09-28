@@ -1,3 +1,62 @@
-# StudyCity High Level Context Analysis
+# Context Diagram
 
 ![studycity_context_diagram.png](https://i.loli.net/2021/09/27/XLTONnjmdt3VBz1.png)
+
+# User Personas
+
+
+# Epics
+## Profile Registration & Management - User & Business
+Users and StudySpaces can register on our website by providing a username and password. They can reset their accounts if they forget the password. They can log in to our website with the accounts they created. They can also edit their profile and add extra security.
+* As a user, I want to be able to create an account by providing an email, username, and password.
+* As a user, I want to be able to edit, and update my account profile.
+* As a user, I want to be able to log into my account using my username and password.
+* As a user, I want to be able to reset my account via email if I forget my password or username.
+
+By claiming a location’s profile, the business will be able to provide a brief description of the location, upload a photo, and update important information such as operating hours and phone numbers.
+* As a business owner, I want to be able to sign up for a StudySpace ‘Business Account’ by providing a business email, username, and password.
+* As a business owner, I want to log into my account using the created username and password.
+* As a business owner, I want to reset my account via email if I forget the password.
+* As a business owner, I want to add an extra layer of security by adding security questions to the log-in process.
+* As a business owner, I want to be able to claim a location, customize my page, including editing the description and featured photos.
+* As a business owner, I want to update my StudySpace profile such as the location’s name, address, business hours, and phone number.
+
+## Search for StudySpaces - User
+Users can either find suitable StudySpaces by either authorizing the application to geolocate the user by their IP address or by supplying their current location in the search bar in the format of a street address. Users can refine this search by filtering for specific StudySpace attributes. For example, when a user clicks ‘search’, the map will populate with local options within a specifiable range (e.g., 1 mile). In terms of refining a search further, a user can enter specific attributes they are seeking for their StudySpace environment. For example, a user can specify “coffee” and “outdoor space” filter options and the StudySpaces within their specified range will appear on the map. Once the user selects a location the wireframe will change to a location-specific overview where overall attribute ratings and reviews will be displayed.
+* As a user, I want to be able to provide my location via IP address or inputting an address into a search bar to find a local StudySpace option
+* As a user, I want to be able to search for StudySpaces based on filterable attributes
+
+## Rate & Review Location Attributes - User
+After a user has been to a StudySpace, they will be able to write a brief review of the location, and rate the location on a number of attributes either on a 1-5 scale, or depending on the particular attribute by providing discrete data (see WiFi speeds and Ambient noise levels). 
+These attributes include but are not limited to:
+1. Workspace size
+1. Seating comfort
+1. Overall cleanliness
+1. Food/drink availability
+1. Lighting/ambience
+1. Outdoor seating
+1. Complying with Covid mandates
+1. WiFi speeds (upload internet speed test screenshot)
+1. Ambient noise levels (upload HTML output from free NIOSH SLM app)
+* As a user, I want to be able to provide a general review on a StudySpace
+* As a user, I want to be able to provide feedback on the attributes of a StudySpace that in a way that will be beneficial to other users
+
+## Search for StudySpaces - Business
+Businesses that have registered their location as a StudyCity StudySpace will have the same search capabilities as the standard user, allowing them to see the attributes of local competitors without the ability to review and rate any location. They can use this information to analyze their competitors' relative offerings which could assist in their ability to make sound business decisions about attracting users. StudySpace businesses will also have a dashboard of aggregate user data that gives pertinent information about their customer base, including average age, composition of user-type, user-reputation, etc, as well as time-series ratings for their location.
+* As a StudySpace owner, I want to be able to see user feedback on my location as well as high-level insights/data that the business can use to better adapt to user expectations
+* As a StudySpace owner, I want to be able to search for competitive locations and view user reviews
+
+## Advertise - Business
+Businesses that have registered their account as a StudyCity ‘Business Account’ will have the option to purchase targeted advertising either in the form of a more prominent “pin” located on the map interface or within the websites available ad space. 
+* As a StudySpace owner, I want to be able to purchase advertising space on StudyCity’s website
+* As a StudySpace owner, I want to be able to pay to emphasize my location and its relative attributes on the map interface relative to other locations
+
+## User & StudySpace Authentication & Profile Management - Administrator
+An administrator needs to be able to authenticate StudySpace ‘Business Accounts’ to ensure that they are legitimate owners of the claimed business location.
+* As an administrator, I want to be able to quickly verify and authenticate a business’ claim to a StudySpace location
+* As an administrator, I want to be able to reset login credentials of StudySpace business accounts on request
+
+## Moderate Reviews - Administrator
+Administrators (automated and/or manual) must have the ability to moderate reviews in terms of language used as well as managing “outlier” reviews.
+* As an administrator, I want the ability to remove reviews that fall outside of StudySpace guidelines for user reviews
+* As an administrator, I want to be able to automate the monitoring of specific words used in reviews
