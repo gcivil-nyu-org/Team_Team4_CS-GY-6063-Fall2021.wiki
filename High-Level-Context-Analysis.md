@@ -74,3 +74,5 @@ An administrator needs to be able to authenticate StudySpace ‘Business Account
 Administrators (automated and/or manual) must have the ability to moderate reviews in terms of language used as well as managing “outlier” reviews.
 * As an administrator, I want the ability to remove reviews that fall outside of StudySpace guidelines for user reviews
 * As an administrator, I want to be able to automate the monitoring of specific words used in reviews
+
+## Database
