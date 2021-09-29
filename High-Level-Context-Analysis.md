@@ -1,6 +1,6 @@
 # Context Diagram
 
-![studycity_context_diagram.png](https://i.loli.net/2021/09/27/XLTONnjmdt3VBz1.png)
+![context_diagram_v3.png](https://i.loli.net/2021/09/29/BVo5a7lz4AFUJjr.png)
 
 # User Personas
 ##  User
