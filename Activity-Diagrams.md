@@ -6,4 +6,6 @@
 
 ![acct_login_biz.png](https://i.loli.net/2021/09/30/u7DN2SgoZmehbqU.png)
 
+![setup_acct_biz.png](https://i.loli.net/2021/09/30/oyCHQVgU89Exlpz.png)
+
 ![pw_reset_biz.png](https://i.loli.net/2021/09/30/m7UDogJKhjwpRde.png)
