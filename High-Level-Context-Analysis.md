@@ -21,7 +21,7 @@ The database system will be the backbone of the StudyCity application, handling 
 
 # Epics
 ## Profile Registration & Management - User & Business
-Users and StudySpaces can register on our website by providing a username and password. They can reset their accounts if they forget the password. They can log in to our website with the accounts they created. They can also edit their profile and add extra security.
+Users and Businesses aspiring to be StudySpaces can register on our website by providing a username and password. Each can reset their accounts if they forget the password. They can log in to our website with the accounts they created. They can also edit their profile and add extra security.
 * As a user, I want to be able to create an account by providing an email, username, and password.
 * As a user, I want to be able to edit, and update my account profile.
 * As a user, I want to be able to log into my account using my username and password.
