@@ -23,15 +23,15 @@ The database system will be the backbone of the StudyCity application, handling 
 ## Profile Registration & Management - User & Business
 Users and Businesses aspiring to be StudySpaces can register on our website by providing a username and password. Each can reset their accounts if they forget the password. They can log in to our website with the accounts they created. They can also edit their profile and add extra security.
 * As a user, I want to be able to create an account by providing an email, username, and password.
-* As a user, I want to be able to edit, and update my account profile.
+* As a user, I want to be able to edit and update my account profile.
 * As a user, I want to be able to log into my account using my username and password.
-* As a user, I want to be able to reset my account via email if I forget my password or username.
+* As a user, I want to be able to reset my password if I forget the password or want to change it.
 
 By claiming a location’s profile, the business will be able to provide a brief description of the location, upload a photo, and update important information such as operating hours and phone numbers.
-* As a business owner, I want to be able to sign up for a StudySpace ‘Business Account’ by providing a business email, username, and password.
-* As a business owner, I want to log into my account using the created username and password.
+* As a business owner, I want to be able to register for a StudySpace ‘business account’ by providing a business email, username, and password.
+* As a business owner, I want to be able to log into my account using my username and password.
 * As a business owner, I want to add an extra layer of security by adding security questions to the account registration process.
-* As a business owner, I want to reset my account via email if I forget the password.
+* As a business owner, I want to be able to reset my password if I forget the password or want to change it.
 * As a business owner, I want to be able to claim a location, customize my page, including editing the description and featured photos.
 * As a business owner, I want to update my StudySpace profile such as the location’s name, address, business hours, and phone number.
 
