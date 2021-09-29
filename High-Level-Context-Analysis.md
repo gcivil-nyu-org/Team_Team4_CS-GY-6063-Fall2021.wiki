@@ -30,8 +30,8 @@ Users and Businesses aspiring to be StudySpaces can register on our website by p
 By claiming a location’s profile, the business will be able to provide a brief description of the location, upload a photo, and update important information such as operating hours and phone numbers.
 * As a business owner, I want to be able to sign up for a StudySpace ‘Business Account’ by providing a business email, username, and password.
 * As a business owner, I want to log into my account using the created username and password.
+* As a business owner, I want to add an extra layer of security by adding security questions to the account registration process.
 * As a business owner, I want to reset my account via email if I forget the password.
-* As a business owner, I want to add an extra layer of security by adding security questions to the log-in process.
 * As a business owner, I want to be able to claim a location, customize my page, including editing the description and featured photos.
 * As a business owner, I want to update my StudySpace profile such as the location’s name, address, business hours, and phone number.
 
