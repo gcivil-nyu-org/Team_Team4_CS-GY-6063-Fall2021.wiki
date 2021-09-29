@@ -75,8 +75,8 @@ Administrators (automated and/or manual) must have the ability to moderate revie
 * As an administrator, I want the ability to remove reviews that fall outside of StudySpace guidelines for user reviews
 * As an administrator, I want to be able to automate the monitoring of specific words used in reviews
 
-## Maintain Account Login & Profile Data - Database System
+## Maintain Account Login & Profile Data - Database
 The database must be constructed in a way to support new account creation, existing account logins, profile-accesses, and profile-updates.
 
-## Maintain Location List & Contextual Data - Database System
+## Maintain Location List & Contextual Data - Database
 The database must be constructed in a way that allows for easy access to the entity set of locations as well as all related contextual data (i.e. both from our resources and user reviews and feedback) for those locations. The location list and preloaded contextual data will be generated using the Yelp! Fusion API, NYC Open Data, and Google Maps API. User generated contextual data will coexist with the preloaded contextual data but will not be required entity attributes.
