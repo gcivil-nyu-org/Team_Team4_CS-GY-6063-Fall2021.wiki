@@ -80,3 +80,22 @@ The database must be constructed in a way to support new account creation, exist
 
 ## Maintain Location List & Contextual Data - Database
 The database must be constructed in a way that allows for easy access to the entity set of locations as well as all related contextual data (i.e. both from our resources and user reviews and feedback) for those locations. The location list and preloaded contextual data will be generated using the Yelp! Fusion API, NYC Open Data, and Google Maps API. User generated contextual data will coexist with the preloaded contextual data but will not be required entity attributes.
+
+# Activity Diagrams
+## Register New Account: handles either ‘User Account’ or StudySpace ‘Business Account’
+![reg_new_account.png](https://i.loli.net/2021/09/30/CJIYdD4M3XwWQnc.png)
+
+## Setup Account Profile: ‘User Account’
+![setup_acct_user.png](https://i.loli.net/2021/09/30/9g6snwQ2pjcBX1x.png)
+
+## Account Login: for both 'User Account' and StudySpace ‘Business Account’
+![acct_login_biz.png](https://i.loli.net/2021/09/30/u7DN2SgoZmehbqU.png)
+
+## Password Reset: User Account
+![pw_reset_user.png](https://i.loli.net/2021/09/30/XIwENJdj68TxHbn.png)
+
+## Setup Account Profile: StudySpace ‘Business Account’
+![setup_acct_biz.png](https://i.loli.net/2021/09/30/oyCHQVgU89Exlpz.png)
+
+## Password Reset: StudySpace ‘Business Account’
+![pw_reset_biz.png](https://i.loli.net/2021/09/30/m7UDogJKhjwpRde.png)
