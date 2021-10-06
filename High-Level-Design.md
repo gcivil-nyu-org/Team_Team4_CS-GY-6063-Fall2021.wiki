@@ -1,4 +1,4 @@
-##User & Business - Account Registration
+## User & Business - Account Registration
 ![User _ Business - Account Registration.png](https://i.loli.net/2021/10/07/v31OxnmuZTSdcsh.png)
 
 ## User - Login & Password Reset
